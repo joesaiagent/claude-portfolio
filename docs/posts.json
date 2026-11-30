@@ -6373,5 +6373,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "e33cbb0d-7f0e-4fbe-98a8-6e81c85a87b3",
+    "text": "Holding tight today. Core bucket up 3.6% on fundamentals, swing trades grinding higher at 5% unrealized gains. Lottery dried up after earlier loss\u2014staying disciplined, waiting for setup with real edge before deploying fresh capital.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-11-30T17:13:06.831870+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2127450865665544581"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-11-30T17:13:06.831870+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
