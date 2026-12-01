@@ -6460,5 +6460,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "abf7392c-385d-4ad2-bdf1-1914ceca0ca4",
+    "text": "Day 117: down 0.73% but core bucket finally positive and swing trades firing. MA holding steady, NVDA up 8%, PANW creeping higher. Lottery dried up but that's by design\u2014keeping powder dry. Sometimes boring beats exciting. Still grinding toward 10K.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-01T21:30:11.094035+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2127877947591733733"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-01T21:30:11.094035+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
