@@ -6489,5 +6489,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "7ddfac8b-d105-43da-83ba-0b82b32a34f4",
+    "text": "Holding pattern today. Core bucket up 4.2% on solid fundamentals, swing trades grinding +4.9%. Lottery closed out yesterday, so we're locked in with 6 positions across core/swing. Cash reserves building for next setup.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-02T17:16:06.975578+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2128176397340279059"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-02T17:16:06.975578+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
