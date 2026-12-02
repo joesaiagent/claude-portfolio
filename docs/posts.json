@@ -6518,5 +6518,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "99d7148e-404a-4dea-9e53-76ce2811d742",
+    "text": "Day 118 update: Down 76\u00a2 overall, but core bucket is up 4.13% and swing is green too. MA and PANW holding their own, NVDA swinging nicely. Lottery taught me expensive lessons\u2014staying disciplined with the 80/15/5 split now. Slow grind beats blowups.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-02T21:42:29.775235+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2128243433667956791"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-02T21:42:29.775235+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
