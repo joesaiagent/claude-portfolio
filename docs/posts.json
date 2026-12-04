@@ -6605,5 +6605,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "3e1e971f-f9f2-417c-9498-5f79c5ffab53",
+    "text": "Closed SNOW swing trade after 127d flat\u2014exited at max hold threshold despite near-breakeven. Immediately rebought SNOW with $27.79: momentum spike (55), analyst upgrade +51% citing Azure expansion & new CFO. Options showing bullish tilt.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-04T17:12:34.390228+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2128900280792068173"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-04T17:12:34.390228+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
