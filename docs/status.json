@@ -1,65 +1,65 @@
 {
-  "timestamp": "2026-12-03T21:42:41.785464+00:00",
+  "timestamp": "2026-12-04T14:14:29.876556+00:00",
   "broker_mode": "LIVE",
   "positions": [
     {
       "ticker": "MA",
       "shares": 0.0969,
       "entry_price": 645.042,
-      "current_price": 666.83,
-      "market_value": 64.615827,
-      "pl_dollars": 2.111257,
-      "pl_pct": 3.3779999999999997,
+      "current_price": 678.83,
+      "market_value": 65.778627,
+      "pl_dollars": 3.274057,
+      "pl_pct": 5.238,
       "bucket": "core"
     },
     {
       "ticker": "PANW",
       "shares": 0.0736,
       "entry_price": 394.18,
-      "current_price": 464.0,
-      "market_value": 34.1504,
-      "pl_dollars": 5.138752,
-      "pl_pct": 17.713,
+      "current_price": 458.91,
+      "market_value": 33.775776,
+      "pl_dollars": 4.764128,
+      "pl_pct": 16.421,
       "bucket": "core"
     },
     {
       "ticker": "RBLX",
       "shares": 0.0408,
       "entry_price": 53.4,
-      "current_price": 57.0642,
-      "market_value": 2.328219,
-      "pl_dollars": 0.149499,
-      "pl_pct": 6.862,
+      "current_price": 57.3046,
+      "market_value": 2.338028,
+      "pl_dollars": 0.159308,
+      "pl_pct": 7.312,
       "bucket": "swing"
     },
     {
       "ticker": "SNOW",
       "shares": 0.1262,
       "entry_price": 284.572,
-      "current_price": 283.61,
-      "market_value": 35.791582,
-      "pl_dollars": -0.121404,
-      "pl_pct": -0.338,
+      "current_price": 279.89,
+      "market_value": 35.322118,
+      "pl_dollars": -0.590868,
+      "pl_pct": -1.645,
       "bucket": "swing"
     },
     {
       "ticker": "V",
       "shares": 0.1575,
       "entry_price": 398.866,
-      "current_price": 430.33,
-      "market_value": 67.776975,
-      "pl_dollars": 4.95558,
-      "pl_pct": 7.888000000000001,
+      "current_price": 437.7,
+      "market_value": 68.93775,
+      "pl_dollars": 6.116355,
+      "pl_pct": 9.736,
       "bucket": "core"
     },
     {
       "ticker": "WMT",
       "shares": 0.3916,
       "entry_price": 126.88,
-      "current_price": 126.04,
-      "market_value": 49.357264,
-      "pl_dollars": -0.328944,
-      "pl_pct": -0.662,
+      "current_price": 127.48,
+      "market_value": 49.921168,
+      "pl_dollars": 0.23496,
+      "pl_pct": 0.473,
       "bucket": "core"
     }
   ],
@@ -67,19 +67,19 @@
     "core": {
       "target_dollars": 240.0,
       "deployed_cost_basis": 204.02,
-      "current_value": 215.9,
-      "unrealized_pl_dollars": 11.88,
-      "unrealized_pl_pct": 5.82,
+      "current_value": 218.41,
+      "unrealized_pl_dollars": 14.39,
+      "unrealized_pl_pct": 7.05,
       "realized_pl_dollars": -20.31,
       "position_count": 4
     },
     "swing": {
       "target_dollars": 60.0,
       "deployed_cost_basis": 38.09,
-      "current_value": 38.12,
-      "unrealized_pl_dollars": 0.03,
-      "unrealized_pl_pct": 0.07,
-      "realized_pl_dollars": 12.49,
+      "current_value": 37.66,
+      "unrealized_pl_dollars": -0.43,
+      "unrealized_pl_pct": -1.13,
+      "realized_pl_dollars": 11.8,
       "position_count": 2
     },
     "lottery": {
@@ -94,9 +94,9 @@
   },
   "cash": 47.53,
   "buying_power": 47.53,
-  "total_invested_value": 254.02,
-  "total_portfolio_value": 301.55,
-  "total_pl_dollars": 1.55,
-  "total_pl_pct": 0.52,
-  "summary": "\ud83d\udcc8 Portfolio $301.55 (+0.52%, P/L $+1.55)\n  core   : 4 pos, $215.90 (+5.82%)\n  swing  : 2 pos, $38.12 (+0.07%)\n  Best: PANW +17.71%  |  Worst: WMT -0.66%"
+  "total_invested_value": 256.07,
+  "total_portfolio_value": 303.6,
+  "total_pl_dollars": 3.6,
+  "total_pl_pct": 1.2,
+  "summary": "\ud83d\udcc8 Portfolio $303.60 (+1.20%, P/L $+3.60)\n  core   : 4 pos, $218.41 (+7.05%)\n  swing  : 2 pos, $37.66 (-1.13%)\n  Best: PANW +16.42%  |  Worst: SNOW -1.65%"
 }
