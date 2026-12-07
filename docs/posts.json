@@ -6692,5 +6692,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "237a7e1c-59e7-4ccb-96de-766b3ce6cc80",
+    "text": "Day 121: up $1.11 (0.37%). Core bucket doing the heavy lifting with PANW up 15% and MA solid at 4.5%. Swing trades treading water but realized gains banking the volatility plays. Still grinding toward that $10K goal. Slow and steady wins here.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-07T21:43:01.547693+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2130055506458788289"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-07T21:43:01.547693+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
