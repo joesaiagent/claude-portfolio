@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-08T17:13:10.752393+00:00",
+  "timestamp": "2026-12-08T21:42:15.378592+00:00",
   "broker_mode": "LIVE",
   "positions": [
     {
       "ticker": "PANW",
       "shares": 0.0736,
       "entry_price": 394.18,
-      "current_price": 477.57,
-      "market_value": 35.149152,
-      "pl_dollars": 6.137504,
-      "pl_pct": 21.154999999999998,
+      "current_price": 472.0,
+      "market_value": 34.7392,
+      "pl_dollars": 5.727552,
+      "pl_pct": 19.742,
       "bucket": "core"
     },
     {
       "ticker": "V",
       "shares": 0.1575,
       "entry_price": 398.866,
-      "current_price": 434.7,
-      "market_value": 68.46525,
-      "pl_dollars": 5.643855,
-      "pl_pct": 8.984,
+      "current_price": 437.2896,
+      "market_value": 68.873112,
+      "pl_dollars": 6.051717,
+      "pl_pct": 9.633,
       "bucket": "core"
     },
     {
       "ticker": "WMT",
       "shares": 0.3916,
       "entry_price": 126.88,
-      "current_price": 126.35,
-      "market_value": 49.47866,
-      "pl_dollars": -0.207548,
-      "pl_pct": -0.418,
+      "current_price": 126.31,
+      "market_value": 49.462996,
+      "pl_dollars": -0.223212,
+      "pl_pct": -0.449,
       "bucket": "core"
     }
   ],
@@ -37,9 +37,9 @@
     "core": {
       "target_dollars": 240.0,
       "deployed_cost_basis": 141.52,
-      "current_value": 153.09,
-      "unrealized_pl_dollars": 11.57,
-      "unrealized_pl_pct": 8.18,
+      "current_value": 153.08,
+      "unrealized_pl_dollars": 11.56,
+      "unrealized_pl_pct": 8.17,
       "realized_pl_dollars": -17.55,
       "position_count": 3
     },
@@ -64,9 +64,9 @@
   },
   "cash": 150.53,
   "buying_power": 150.53,
-  "total_invested_value": 153.09,
-  "total_portfolio_value": 303.62,
-  "total_pl_dollars": 3.62,
-  "total_pl_pct": 1.21,
-  "summary": "\ud83d\udcc8 Portfolio $303.62 (+1.21%, P/L $+3.62)\n  core   : 3 pos, $153.09 (+8.18%)\n  Best: PANW +21.15%  |  Worst: WMT -0.42%"
+  "total_invested_value": 153.08,
+  "total_portfolio_value": 303.61,
+  "total_pl_dollars": 3.61,
+  "total_pl_pct": 1.2,
+  "summary": "\ud83d\udcc8 Portfolio $303.61 (+1.20%, P/L $+3.61)\n  core   : 3 pos, $153.08 (+8.17%)\n  Best: PANW +19.74%  |  Worst: WMT -0.45%"
 }
