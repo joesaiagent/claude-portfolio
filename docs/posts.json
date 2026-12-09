@@ -6779,5 +6779,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "5d9d1369-45ba-4bb5-b3f3-8e3e2566e302",
+    "text": "Day 123: Up $2.04 to $302. Core bucket is solid with PANW and V leading the charge, swing trade (OKTA) taking a small breather. Lottery bucket stayed disciplined this round. Slow and steady on the path to $10K.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-09T21:43:25.382108+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2130780381716578736"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-09T21:43:25.382108+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
