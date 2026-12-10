@@ -1,45 +1,35 @@
 {
-  "timestamp": "2026-12-10T14:14:26.998275+00:00",
+  "timestamp": "2026-12-10T17:13:57.430304+00:00",
   "broker_mode": "LIVE",
   "positions": [
-    {
-      "ticker": "OKTA",
-      "shares": 0.1342,
-      "entry_price": 217.4,
-      "current_price": 210.86,
-      "market_value": 28.297412,
-      "pl_dollars": -0.877668,
-      "pl_pct": -3.008,
-      "bucket": "swing"
-    },
     {
       "ticker": "PANW",
       "shares": 0.0736,
       "entry_price": 394.18,
-      "current_price": 453.47,
-      "market_value": 33.375392,
-      "pl_dollars": 4.363744,
-      "pl_pct": 15.040999999999999,
+      "current_price": 450.915,
+      "market_value": 33.187344,
+      "pl_dollars": 4.175696,
+      "pl_pct": 14.393,
       "bucket": "core"
     },
     {
       "ticker": "V",
       "shares": 0.1575,
       "entry_price": 398.866,
-      "current_price": 435.3903,
-      "market_value": 68.573972,
-      "pl_dollars": 5.752577,
-      "pl_pct": 9.157,
+      "current_price": 432.195,
+      "market_value": 68.070713,
+      "pl_dollars": 5.249318,
+      "pl_pct": 8.356,
       "bucket": "core"
     },
     {
       "ticker": "WMT",
       "shares": 0.3916,
       "entry_price": 126.88,
-      "current_price": 124.92,
-      "market_value": 48.918672,
-      "pl_dollars": -0.767536,
-      "pl_pct": -1.545,
+      "current_price": 123.91,
+      "market_value": 48.523156,
+      "pl_dollars": -1.163052,
+      "pl_pct": -2.341,
       "bucket": "core"
     }
   ],
@@ -47,20 +37,20 @@
     "core": {
       "target_dollars": 240.0,
       "deployed_cost_basis": 141.52,
-      "current_value": 150.87,
-      "unrealized_pl_dollars": 9.35,
-      "unrealized_pl_pct": 6.61,
+      "current_value": 149.78,
+      "unrealized_pl_dollars": 8.26,
+      "unrealized_pl_pct": 5.84,
       "realized_pl_dollars": -17.55,
       "position_count": 3
     },
     "swing": {
       "target_dollars": 60.0,
-      "deployed_cost_basis": 29.18,
-      "current_value": 28.3,
-      "unrealized_pl_dollars": -0.88,
-      "unrealized_pl_pct": -3.01,
+      "deployed_cost_basis": 0,
+      "current_value": 0,
+      "unrealized_pl_dollars": 0,
+      "unrealized_pl_pct": 0,
       "realized_pl_dollars": 10.77,
-      "position_count": 1
+      "position_count": 0
     },
     "lottery": {
       "target_dollars": 0.0,
@@ -72,11 +62,11 @@
       "position_count": 0
     }
   },
-  "cash": 121.34,
-  "buying_power": 121.34,
-  "total_invested_value": 179.17,
-  "total_portfolio_value": 300.51,
-  "total_pl_dollars": 0.51,
-  "total_pl_pct": 0.17,
-  "summary": "\ud83d\udcc8 Portfolio $300.51 (+0.17%, P/L $+0.51)\n  core   : 3 pos, $150.87 (+6.61%)\n  swing  : 1 pos, $28.30 (-3.01%)\n  Best: PANW +15.04%  |  Worst: OKTA -3.01%"
+  "cash": 149.69,
+  "buying_power": 149.69,
+  "total_invested_value": 149.78,
+  "total_portfolio_value": 299.47,
+  "total_pl_dollars": -0.53,
+  "total_pl_pct": -0.18,
+  "summary": "\ud83d\udcc9 Portfolio $299.47 (-0.18%, P/L $-0.53)\n  core   : 3 pos, $149.78 (+5.84%)\n  Best: PANW +14.39%  |  Worst: WMT -2.34%"
 }

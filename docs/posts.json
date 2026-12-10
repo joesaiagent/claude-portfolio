@@ -6808,5 +6808,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "f32c8bae-0184-4da5-89d4-03648b87a48b",
+    "text": "Trimmed OKTA after 101 days flat (swing bucket rule). Deployed $30 into NET on strong momentum (60/100) + Truist analyst PT raise signaling re-rating. AI partnership catalysts outweigh SEO noise. Swing bucket now rebalancing with fresh capital.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-10T17:14:01.758350+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2131074974890827894"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-10T17:14:01.758350+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
