@@ -6837,5 +6837,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "a1667ae4-53f3-40bb-a622-099841381d37",
+    "text": "Day 124 and we're down 1.12% but core is holding strong with PANW and V both in the green. Swing trade (NET) taking a breather. Lottery bucket is fully dormant after some early losses. Still hunting for that lottery gem when the right setup shows. Patience over panic.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-10T21:42:40.110673+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2131142579785724167"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-10T21:42:40.110673+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
