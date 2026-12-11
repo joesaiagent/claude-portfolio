@@ -6895,5 +6895,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "76ca0ec4-f461-4d44-a282-02ced1a5ec43",
+    "text": "Day 125: down $2.25, sitting at $297.75. Core bucket doing heavy lifting with PANW up 11.6% and V up 7.6%, but swing trade COIN is flat-ish. Lottery took hits earlier. Still grinding toward $10K with the 3-bucket system. Small losses sting but the thesis holds.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-11T21:43:16.957061+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2131505122656022905"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-11T21:43:16.957061+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
