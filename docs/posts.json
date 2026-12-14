@@ -6924,5 +6924,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "3508fa07-7f0d-4765-a814-29c79e0bdbb0",
+    "text": "Sold COIN after 185d flat hold (swing bucket frees up cash). Deployed $30 into SHOP (swing) on 67 momentum + analyst upgrade to 1.7 rating\u2014tax service headwind offset by checkout expansion tailwind, mixed but technically setup looks solid.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-14T17:13:12.311009+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2132524318663860535"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-14T17:13:12.311009+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
