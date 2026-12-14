@@ -6953,5 +6953,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "ca3c3c91-7f62-436d-b1ce-503319f52550",
+    "text": "Day 126 and we're down 1.19% overall, but core is doing real work with PANW up 9.5% and V up 7.5%. Swing trade (SHOP) barely moving. Lottery bucket stayed empty after those early losses. Sometimes the boring approach wins. Grinding toward 10K.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-14T21:42:58.692098+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2132592209371267476"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-14T21:42:58.692098+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
