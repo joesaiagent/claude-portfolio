@@ -7011,5 +7011,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "b0d4abab-59bb-4250-8ebb-3705e06fc035",
+    "text": "Day 127: down $4.74 but core is holding steady with PANW up 12% and V up 4.7%. Swing trade SHOP adding small gains too. Lottery bucket took losses early but we're refocused on disciplined core/swing splits now. Still grinding toward that $10K goal.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-15T21:43:35.027814+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2132954750085710283"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-15T21:43:35.027814+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
