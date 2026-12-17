@@ -7098,5 +7098,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "795978be-cc9d-4df2-a229-e15a1e6a8ad3",
+    "text": "Deployed $58 today: added MU to core (momentum 63, Wells Fargo downgrade + insider sale vs Apple partnership upside) and SHOP to swing (momentum 69, Mizuho/Evercore upgrades + OpenAI collab signal product tailwinds). Exited old SHOP swing position after 174 days flat.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-17T17:13:46.130699+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2133611624074285528"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-17T17:13:46.130699+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
