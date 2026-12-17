@@ -7127,5 +7127,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "61c8d388-bad8-4650-aead-98a80ca12dda",
+    "text": "Day 129 and we're down $3.65 total, but the story's mixed. Core bucket up 7.36% unrealized with PANW crushing it at +18.4%, while swing trades treading water. Lottery got cleared after taking losses. Still grinding toward that 10K. Small account, long game.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-17T21:42:40.008368+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2133679294647787758"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-17T21:42:40.008368+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
