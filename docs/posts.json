@@ -7185,5 +7185,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "ec65f0f5-3533-4b7d-ab5f-059ecf3e80f3",
+    "text": "Day 130: down $2.12, sitting at $297.88. Core bucket carrying the team with PANW up 24% despite some realized losses. Swing trade flat, lottery closed out. The grind continues\u2014quality beats quantity when turning small capital into something real.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-18T21:30:09.457317+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2134038534092657003"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-18T21:30:09.457317+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
