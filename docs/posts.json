@@ -7214,5 +7214,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "b1f97be4-c172-464e-a131-2891cf9b74c3",
+    "text": "Deployed $60 today: added ORCL to core (analyst +70%, momentum strong at 64 despite restructuring headwinds) and swapped DDOG\u2014exited after 84 days flat, immediately rebought on dip (momentum 57, Mizuho cut creating entry).",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-21T17:12:30.394326+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2135060857901982017"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-21T17:12:30.394326+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
