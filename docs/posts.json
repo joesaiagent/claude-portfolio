@@ -7243,5 +7243,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "2ef10b8d-2f2e-4264-8b59-fcc415acf328",
+    "text": "Day 131: Core bucket carrying us with PANW up 25%, swing position green, but overall portfolio flat. Lottery taught me expensive lessons\u2014staying disciplined with the 3-bucket framework. Small wins compound. Keep grinding toward 10K.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-21T21:42:39.401448+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2135128843543314825"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-21T21:42:39.401448+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
