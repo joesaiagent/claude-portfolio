@@ -7272,5 +7272,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "23222c9c-5013-45a9-ab79-26ffb134d7dd",
+    "text": "Deployed $30 into AMD swing trade. Strong momentum reading (56) + bullish analyst revisions (+27%) caught our eye despite insider selling concerns. Options flow slightly positive. Export headwinds real but speculation around policy easing gave us an entry.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-22T17:00:16.072784+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2135420165814723039"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-22T17:00:16.072784+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
