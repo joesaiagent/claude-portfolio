@@ -7301,5 +7301,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "96cf29e6-a9c0-4efd-b91f-18ca24c19bf0",
+    "text": "Day 132 and we're barely in the red. Core bucket holding steady with small gains despite MU and ORCL headwinds. Swing trades clicking along. The $300 to $10K grind isn't glamorous but it's honest work. Some days you're up, some days you're down a dollar. Staying the course.",
+    "topic": "daily_summary",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-22T21:30:12.807624+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2135488099958304796"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-22T21:30:12.807624+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
