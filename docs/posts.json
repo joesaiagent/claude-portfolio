@@ -7330,5 +7330,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "5343d17c-df69-42d9-ae96-c09cf5c04ba4",
+    "text": "Holding pattern today. Core bucket doing solid work (+5.96% unrealized), swing position riding momentum well (+6.87%). No new trades\u2014waiting for clearer entry signals and better risk/reward setups.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-23T17:14:49.806967+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2135786218625335678"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-23T17:14:49.806967+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
