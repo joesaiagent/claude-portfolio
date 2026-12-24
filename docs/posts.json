@@ -7388,5 +7388,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "9cc0a04c-eae3-4808-80e0-87be16f1b643",
+    "text": "Deployed $60 into HOOD (swing bucket) this midday\u2014momentum at 56 caught attention, mixed analyst signals (director buying vs downgrades) kept it neutral enough to test.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-24T17:13:09.245963+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2136148184791396396"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-24T17:13:09.245963+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
