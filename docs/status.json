@@ -1,55 +1,55 @@
 {
-  "timestamp": "2026-12-28T21:43:56.893752+00:00",
+  "timestamp": "2026-12-29T14:00:58.965069+00:00",
   "broker_mode": "LIVE",
   "positions": [
     {
       "ticker": "AMD",
       "shares": 0.0595,
       "entry_price": 479.14,
-      "current_price": 482.48,
-      "market_value": 28.70756,
-      "pl_dollars": 0.19873,
-      "pl_pct": 0.697,
+      "current_price": 479.0,
+      "market_value": 28.5005,
+      "pl_dollars": -0.00833,
+      "pl_pct": -0.029,
       "bucket": "core"
     },
     {
       "ticker": "ORCL",
       "shares": 0.2482,
       "entry_price": 122.814,
-      "current_price": 117.65,
-      "market_value": 29.20073,
-      "pl_dollars": -1.281705,
-      "pl_pct": -4.205,
+      "current_price": 117.76,
+      "market_value": 29.228032,
+      "pl_dollars": -1.254403,
+      "pl_pct": -4.115,
       "bucket": "core"
     },
     {
       "ticker": "PANW",
       "shares": 0.0736,
       "entry_price": 394.18,
-      "current_price": 499.7618,
-      "market_value": 36.782468,
-      "pl_dollars": 7.77082,
-      "pl_pct": 26.784999999999997,
+      "current_price": 504.8,
+      "market_value": 37.15328,
+      "pl_dollars": 8.141632,
+      "pl_pct": 28.063,
       "bucket": "core"
     },
     {
       "ticker": "SHOP",
       "shares": 0.18,
       "entry_price": 166.168,
-      "current_price": 174.82,
-      "market_value": 31.4676,
-      "pl_dollars": 1.55736,
-      "pl_pct": 5.207,
+      "current_price": 174.2631,
+      "market_value": 31.367358,
+      "pl_dollars": 1.457118,
+      "pl_pct": 4.872,
       "bucket": "swing"
     },
     {
       "ticker": "V",
       "shares": 0.1575,
       "entry_price": 398.866,
-      "current_price": 446.99,
-      "market_value": 70.400925,
-      "pl_dollars": 7.57953,
-      "pl_pct": 12.065,
+      "current_price": 447.0,
+      "market_value": 70.4025,
+      "pl_dollars": 7.581105,
+      "pl_pct": 12.068,
       "bucket": "core"
     }
   ],
@@ -57,18 +57,18 @@
     "core": {
       "target_dollars": 240.0,
       "deployed_cost_basis": 150.82,
-      "current_value": 165.09,
-      "unrealized_pl_dollars": 14.27,
-      "unrealized_pl_pct": 9.46,
+      "current_value": 165.28,
+      "unrealized_pl_dollars": 14.46,
+      "unrealized_pl_pct": 9.59,
       "realized_pl_dollars": -23.73,
       "position_count": 4
     },
     "swing": {
       "target_dollars": 60.0,
       "deployed_cost_basis": 29.91,
-      "current_value": 31.47,
-      "unrealized_pl_dollars": 1.56,
-      "unrealized_pl_pct": 5.21,
+      "current_value": 31.37,
+      "unrealized_pl_dollars": 1.46,
+      "unrealized_pl_pct": 4.87,
       "realized_pl_dollars": 8.16,
       "position_count": 1
     },
@@ -84,9 +84,9 @@
   },
   "cash": 101.21,
   "buying_power": 101.21,
-  "total_invested_value": 196.56,
-  "total_portfolio_value": 297.77,
-  "total_pl_dollars": -2.23,
-  "total_pl_pct": -0.74,
-  "summary": "\ud83d\udcc9 Portfolio $297.77 (-0.74%, P/L $-2.23)\n  core   : 4 pos, $165.09 (+9.46%)\n  swing  : 1 pos, $31.47 (+5.21%)\n  Best: PANW +26.78%  |  Worst: ORCL -4.21%"
+  "total_invested_value": 196.65,
+  "total_portfolio_value": 297.86,
+  "total_pl_dollars": -2.14,
+  "total_pl_pct": -0.71,
+  "summary": "\ud83d\udcc9 Portfolio $297.86 (-0.71%, P/L $-2.14)\n  core   : 4 pos, $165.28 (+9.59%)\n  swing  : 1 pos, $31.37 (+4.87%)\n  Best: PANW +28.06%  |  Worst: ORCL -4.12%"
 }
