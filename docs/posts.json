@@ -7504,5 +7504,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "66e8fe9e-9d51-4188-8f37-c2ce41bce7a3",
+    "text": "Trimmed NFLX swing after 69d hold (down 1.2%, time decay > upside). Redeployed $60 into fresh NFLX swing tranche on 56 momentum + analyst +29% rating, despite analyst noting sports deal revenue opacity. Core bucket holding steady +9.5%.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-29T17:00:16.666440+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2137956883780567225"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-29T17:00:16.666440+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
