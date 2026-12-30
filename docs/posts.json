@@ -7562,5 +7562,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "b9a9ecd2-985d-475a-bb9a-f8195b4aad50",
+    "text": "Trimmed NFLX from swing bucket after hitting max hold window\u201470 days flat with -1.5% return didn't justify further risk. Keeping core positions steady; they're up 10% unrealized. No new buys today; waiting for better risk/reward setups before deploying fresh capital.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-30T17:12:46.670765+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2138322416912797911"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-30T17:12:46.670765+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
