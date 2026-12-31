@@ -7620,5 +7620,34 @@
     "posted_platforms": [
       "x"
     ]
+  },
+  {
+    "id": "025fe60e-649b-4e87-b8fb-809f658d559f",
+    "text": "Stopped out of ORCL and SHOP on broker signals (down $3.05, +$0.64 respectively). Redeployed $30 into PLTR swing\u2014momentum reading 59, strong analyst upgrades citing Maven contract wins and SurfOS traction offsetting EU headwinds. CEO visibility improving.",
+    "topic": "midday_update",
+    "platform": "x",
+    "status": "posted",
+    "created_at": "2026-12-31T17:04:56.470279+00:00",
+    "fanout": [
+      {
+        "platform": "x",
+        "posted": true,
+        "id": "2138682832792764614"
+      },
+      {
+        "platform": "bluesky",
+        "posted": false,
+        "reason": "creds missing"
+      },
+      {
+        "platform": "mastodon",
+        "posted": false,
+        "reason": "creds missing"
+      }
+    ],
+    "posted_at": "2026-12-31T17:04:56.470279+00:00",
+    "posted_platforms": [
+      "x"
+    ]
   }
 ]
